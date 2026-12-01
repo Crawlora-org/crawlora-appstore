@@ -1,6 +1,6 @@
 {
   "name": "crawlora/appstore",
-  "description": "Crawlora App Store API client with 15 endpoints for app search, details, reviews, ratings, privacy labels, version history, charts, editorial collections, and developers",
+  "description": "PHP client for Crawlora's hosted App Store API. Access app search, details, reviews, ratings, privacy labels, version history, charts, editorial collections, and developers.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -46,6 +46,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=appstore-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-appstore",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=appstore-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-appstore/blob/main/php/README.md"
   }
 }

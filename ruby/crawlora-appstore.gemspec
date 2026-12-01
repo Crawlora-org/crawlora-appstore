@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-appstore"
   spec.version = Crawlora::Appstore::VERSION
   spec.summary = "App Store API client for Crawlora (15 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted App Store API. Covers app search, details, reviews, ratings, privacy labels, version history, charts, editorial collections, and developers across 15 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted App Store API. Access app search, details, reviews, ratings, privacy labels, version history, charts, editorial collections, and developers. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
