@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted App Store API at `https://api.crawlora.net/api/v1`. It exposes 15 endpoints covering app search, details, reviews, ratings, privacy labels, version history, charts, editorial collections, and developers; it does not call or scrape App Store directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=appstore-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=appstore-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=appstore-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=appstore-ruby-pricing)
+
 ## Install
 
 ```ruby
